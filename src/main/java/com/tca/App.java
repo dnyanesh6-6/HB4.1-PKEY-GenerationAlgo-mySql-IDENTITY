@@ -7,10 +7,7 @@ import org.hibernate.Transaction;
 import org.hibernate.cfg.Configuration;
 
 
-/**
- * Hello world!
- *
- */
+
 public class App 
 {
     public static void main( String[] args )
@@ -33,7 +30,7 @@ public class App
 
             Student ob = new Student();
             ob.setPer(23.54);
-            ob.setName("sss");
+            ob.setName("Ankit");
 
             session.persist(ob);
 
@@ -44,8 +41,10 @@ public class App
 
 
             transaction.commit();
-            System.out.println("done");
-        } catch (Exception e)
+
+            //System.out.println("done");
+        }
+        catch (Exception e)
         {
             transaction.rollback();
             System.out.println(e.getMessage());
@@ -56,6 +55,6 @@ public class App
             sessionFactory.close();
         }
 
-        System.out.println( "Hello World!" );
+
     }
 }
